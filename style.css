@@ -1,0 +1,71 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    color: darkblue;
+    text-align: center;
+    font-size: 40px;
+}
+
+/* Section Headings */
+h2 {
+    color: darkslateblue;
+    text-align: center;
+    font-size: 28px;
+}
+
+/* Destination Headings */
+h3 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Paragraphs */
+p {
+    color: darkslategray;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Navigation Links */
+a {
+    color: darkblue;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Hover Effect */
+a:hover {
+    color: white;
+}
+
+/* Images */
+img {
+    border: 3px solid white;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* Image Hover */
+img:hover {
+    opacity: 0.7;
+}
+
+/* Video */
+video {
+    border: 3px solid white;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Audio */
+audio {
+    display: block;
+    margin: 20px auto;
+}
